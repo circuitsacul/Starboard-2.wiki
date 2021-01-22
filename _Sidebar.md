@@ -1,2 +1,2 @@
 # Pages:
- - [Home](https://github.com/CircuitsBots/Starboard-2/wiki)
+ - **[Home](https://github.com/CircuitsBots/Starboard-2/wiki)**
