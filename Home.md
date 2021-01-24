@@ -1,5 +1,5 @@
 # Welcome!
-Thanks for coming to Starboard's docs -- here you can find general info on Starboard as well as a guide to setting it up.
+Thanks for coming to Starboard's docs -- here you can find general info on Starboard as well as a setup guide.
 If you ever have any questions, feel free to [join the support server](https://discord.gg/3gK8mSA).
 
 ## What is a starboard?
