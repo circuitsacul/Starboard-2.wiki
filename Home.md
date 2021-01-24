@@ -16,3 +16,4 @@ With this starboard, you are able to do much more than just that. You can have m
  - Awards roles (both XP based and position based)
  - Permroles (based on discord role permissions system)
  - AutoStarChannels (where Starboard will automatically add reactions to messages sent there)
+ - Slash commands
